@@ -86,9 +86,5 @@ You only need a modern web browser (like Google Chrome, Firefox, or Safari).
 
 ## Contact
 
+**Created with ❤️ by [MD SHEHZAD]**
 Project Link: [https://github.com/your-username/naari-project](https://github.com/your-username/naari-project)
-
-*Authors - CodeMagicians:*
-*   *Email:* [contact2naari@gmail.com](mailto:contact2naari@gmail.com)
-*   *Twitter:* [@Naari\_official](https://x.com/Naari_official)
-*   *Facebook:* [Naari Official](https://www.facebook.com/profile.php?id=61583618896864)
